@@ -33,8 +33,11 @@ export interface Course {
 export interface Subject {
   id:         string;
   name:       string;
-  schedule?:  string;   // VD: "Mon 8:00-10:00, Wed 14:00-16:00"
+  schedule?:  string;
   created_at: string;
+  // thêm 2 dòng này
+  price?:     number;
+  title?:     string;
 }
 
 // ── SUBJECT ENROLLMENTS ───────────────────────
